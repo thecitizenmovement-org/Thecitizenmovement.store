@@ -20,10 +20,8 @@
   a{color:var(--bright)}
   .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
 
-
   .ribbon{background:#7A3E00;color:#FFE9C9;text-align:center;font-size:.78rem;letter-spacing:.14em;
     text-transform:uppercase;padding:6px 10px;font-family:Arial,Helvetica,sans-serif}
-
 
   .hero{position:relative;text-align:center;padding:64px 18px 54px;overflow:hidden;
     background:transparent}
@@ -40,18 +38,15 @@
   .btn.ghost{background:transparent;color:var(--bright);border:1.5px solid var(--gold)}
   .btn.small{padding:9px 18px;font-size:.92rem}
 
-
   section{padding:46px 0 8px}
   h2{font-weight:normal;font-size:1.7rem;color:var(--ink);text-align:center;margin-bottom:6px}
   .sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 26px}
-
 
   .demo{display:flex;justify-content:center;gap:8px;margin-bottom:26px;font-family:Arial,Helvetica,sans-serif;font-size:.82rem}
   .demo button{background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:999px;
     padding:7px 16px;cursor:pointer;font-family:inherit}
   .demo button.on{color:#171207;background:var(--gold);border-color:var(--gold);font-weight:bold}
   .demo-note{text-align:center;color:var(--muted);font-size:.8rem;margin:-16px 0 24px;font-family:Arial,Helvetica,sans-serif}
-
 
   .grid{display:grid;grid-template-columns:1fr;gap:20px}
   @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
@@ -67,7 +62,6 @@
   .card p{color:var(--muted);font-size:.95rem;margin-bottom:16px}
   .card .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 
-
   .card[data-state="sealed"] .thumb{filter:saturate(.55) brightness(.8)}
   .seal{position:absolute;top:14px;right:8px;background:var(--alert);color:#171207;
     font-family:Arial,Helvetica,sans-serif;font-size:.68rem;font-weight:bold;letter-spacing:.18em;
@@ -78,24 +72,20 @@
   .card[data-state="owned"] .open-btn{display:inline-block}
   .card[data-state="owned"] .buy-btn{display:none}
 
-
   .card[data-state="owned"]{transform:translateY(-6px);border-color:var(--gold);
     box-shadow:0 18px 38px rgba(0,0,0,.6),0 0 0 1px var(--gold),0 0 26px rgba(255,215,0,.22)}
   .card[data-state="owned"]:hover{transform:translateY(-10px);
     box-shadow:0 24px 44px rgba(0,0,0,.65),0 0 0 1px var(--bright),0 0 34px rgba(255,225,77,.3)}
 
-
   .card:hover{transform:translateY(-4px);border-color:var(--gold);
     box-shadow:0 16px 34px rgba(0,0,0,.6),0 0 22px rgba(198,164,93,.18)}
   .card:active{transform:translateY(-1px) scale(.995)}
-
 
   .card.free .thumb{filter:none}
   .card.free .seal{display:none}
   .tag{position:absolute;top:14px;right:8px;background:#2e4a2e;color:#cdeecd;
     font-family:Arial,Helvetica,sans-serif;font-size:.68rem;font-weight:bold;letter-spacing:.18em;
     padding:5px 12px;border-radius:4px;text-transform:uppercase}
-
 
   .donate{text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;
     padding:30px 20px;margin:40px 0 10px}
@@ -120,10 +110,35 @@
 .member-panel .btn{margin-top:14px}
 .toast{position:fixed;z-index:99;left:50%;bottom:22px;transform:translate(-50%,130%);padding:13px 18px;background:var(--bright);color:#171207;border:1px solid var(--gold);font-weight:700;transition:transform .25s}
 .toast.show{transform:translate(-50%,0)}
-</style>
+
+
+.topnav{background:#1A1A1A;border-bottom:1px solid var(--line);padding:10px 18px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-family:Arial,Helvetica,sans-serif;font-size:.9rem}
+.store-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:26px 0 6px;font-family:Arial,Helvetica,sans-serif}
+.store-tabs button{background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+    padding:10px 20px;cursor:pointer;font-family:inherit;font-size:.95rem}
+.store-tabs button[aria-selected="true"]{background:var(--gold);color:#171207;border-color:var(--gold);font-weight:bold}
+.tab-panel[hidden]{display:none}
+.merch-sub{font-size:1.3rem;color:var(--gold);text-align:left;margin:34px 0 4px;font-weight:normal}
+.merch-sub-note{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+
+.token-chip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+    margin-top:14px;padding:12px 16px;border:1px solid var(--line);
+    border-radius:10px;background:var(--panel2);font-size:1.05rem}
+.token-coin{font-size:1.4rem}
+.token-chip strong{color:var(--gold);font-size:1.25rem}
+.token-note{color:var(--muted);font-size:.95rem}
+.token-earn{margin-left:auto;color:var(--bright)}
+.token-btn{cursor:pointer}
+.token-btn[disabled]{opacity:.5;cursor:wait}
+.token-price{color:var(--gold);font-weight:bold}
+.token-excluded{color:var(--muted);font-size:.92rem;margin-top:8px}
+.ship-form{margin-top:10px;display:grid;gap:8px}
+.ship-form input{background:#0e0e0e;color:var(--ink);border:1px solid var(--line);
+    border-radius:8px;padding:9px 10px;font-family:inherit;font-size:1rem;width:100%}
+.token-paid{color:var(--gold);font-weight:bold}</style>
 </head>
 <body>
-<nav class="topnav"><a href="./">Store</a><a href="#catalog">Catalog</a><a href="#free">Free Fact Sheets</a><a href="#library">Law Library</a><a href="assistant.html">Legal Assistant</a><a href="scam-intel.html">Scam Intel</a><a href="foundry.html" class="foundry-link" hidden>Foundry</a><a href="assistant.html">Sign in</a><a href="reset-password.html">Forgot password?</a><a href="https://thecitizenmovement.org">Movement</a></nav>
+<nav class="topnav"><a href="./">Store</a><a href="#merchandise">Merchandise</a><a href="#catalog">Catalog</a><a href="#free">Free Fact Sheets</a><a href="#library">Law Library</a><a href="assistant.html">Legal Assistant</a><a href="foundry.html" class="foundry-link" hidden>Foundry</a><a href="assistant.html">Sign in</a><a href="reset-password.html">Forgot password?</a><a href="https://thecitizenmovement.org">Movement</a></nav>
 
 <style>
   .ucm-ticker{background:#fff;color:#101828;overflow:hidden;white-space:nowrap;
@@ -248,8 +263,113 @@
 <div class="member-panel" id="member-panel"><div id="member-auth-box"><h3>Member Sign In</h3><p class="coming">Loading member system…</p></div></div>
 <div class="member-panel" id="member-profile-egg" hidden><h3>Your member profile — optional information</h3><p class="muted">Add your personal information (optional) — saved only if you choose to, in the store.</p><p><a href="https://thecitizenmovement.com/info-member-profile.html">Your member profile — optional information</a></p><p><a href="https://thecitizenmovement.store/">Add your personal information (optional)</a></p></div>
 
+  <div class="store-tabs" role="tablist" aria-label="Store sections">
+    <button type="button" role="tab" id="tab-merchandise" data-tab-target="merchandise" aria-selected="true" aria-controls="merchandise">Merchandise</button>
+    <button type="button" role="tab" id="tab-catalog" data-tab-target="catalog" aria-selected="false" aria-controls="catalog">Catalog</button>
+    <button type="button" role="tab" id="tab-free" data-tab-target="free" aria-selected="false" aria-controls="free">Free Fact Sheets</button>
+    <button type="button" role="tab" id="tab-library" data-tab-target="library" aria-selected="false" aria-controls="library">Law Library</button>
+    <button type="button" role="tab" id="tab-donate" data-tab-target="donate" aria-selected="false" aria-controls="donate">Donate</button>
+  </div>
 
-  <section id="catalog">
+  <section id="merchandise" class="tab-panel" role="tabpanel" aria-labelledby="tab-merchandise">
+    <h2>Merchandise</h2>
+    <p class="sub">Made and held by the movement. Every $1 you donate earns 1 Citizen Token, and tokens spend here — 1 token = $1. Drop-ship items aren't for sale yet.</p>
+<div class="token-chip" id="token-chip" hidden>
+  <span class="token-coin" aria-hidden="true">&#129689;</span>
+  <span>Your Citizen Tokens: <strong id="token-balance">&hellip;</strong></span>
+  <span class="token-note">1 token = $1 donated &middot; spendable on housed merch only</span>
+  <a class="token-earn" href="#donate">Earn tokens — donate $1</a>
+</div>
+
+
+
+
+
+
+
+
+    <h3 class="merch-sub">Regular Stickers</h3>
+    <p class="merch-sub-note">Printable sticker sheets — print at home on sticker paper. 1 token or $1, yours forever.</p>
+    <div class="grid">
+<article class="card" data-item-key="stickers" data-token-price="1" data-physical="false">
+      <div class="thumb">&#11088;</div>
+      <h3>Citizen Stickers</h3>
+      <p>Printable sticker sheets — download instantly, print at home on sticker paper, cut and stick. Yours forever.</p>
+      <div class="price"><span class="token-price">1 token</span> <span>or $1</span></div>
+      <div class="row">
+        <button class="btn small token-btn" data-pay-tokens>Pay with Tokens</button>
+        <a class="btn small buy-btn" href="https://buy.stripe.com/6oUfZad8K0rU7hH2Fe5wI0a" target="_blank" rel="noopener">Buy — $1</a>
+      </div>
+      <p class="token-status"></p>
+    </article>
+    </div>
+
+
+    <h3 class="merch-sub">Tattoo Flash</h3>
+    <p class="merch-sub-note">Printable flash sheets — movement designs to take to your artist. 1 token or $1, yours forever.</p>
+    <div class="grid">
+<article class="card" data-item-key="tattoo-flash" data-token-price="1" data-physical="false">
+      <div class="thumb">&#9876;</div>
+      <h3>Tattoo Flash Sheets</h3>
+      <p>Printable flash sheets — movement designs to take to your artist. Digital download, print at home.</p>
+      <div class="price"><span class="token-price">1 token</span> <span>or $1</span></div>
+      <div class="row">
+        <button class="btn small token-btn" data-pay-tokens>Pay with Tokens</button>
+        <a class="btn small buy-btn" href="https://buy.stripe.com/9B65kw0lY0rUdG593C5wI09" target="_blank" rel="noopener">Buy — $1</a>
+      </div>
+      <p class="token-status"></p>
+    </article>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <h3 class="merch-sub">Activity Books</h3>
+    <p class="merch-sub-note">Printable activity books for young citizens. 1 token or $1, yours forever.</p>
+    <div class="grid">
+<article class="card" data-item-key="activity-book" data-token-price="1" data-physical="false">
+      <div class="thumb">&#128214;</div>
+      <h3>Citizen Activity Book for Kids</h3>
+      <p>A printable activity book — mazes, word finds, coloring, and know-your-rights pages for young citizens.</p>
+      <div class="price"><span class="token-price">1 token</span> <span>or $1</span></div>
+      <div class="row">
+        <button class="btn small token-btn" data-pay-tokens>Pay with Tokens</button>
+        <a class="btn small buy-btn" href="https://buy.stripe.com/9B614g6KmcaCfOda7G5wI08" target="_blank" rel="noopener">Buy — $1</a>
+      </div>
+      <p class="token-status"></p>
+    </article>
+    </div>
+
+
+    <h3 class="merch-sub">Coloring Sheets</h3>
+    <p class="merch-sub-note">Printable coloring pages — liberty themes for kids and grown-ups. 1 token or $1, yours forever.</p>
+    <div class="grid">
+<article class="card" data-item-key="coloring-sheets" data-token-price="1" data-physical="false">
+      <div class="thumb">&#127912;</div>
+      <h3>Citizen Coloring Sheets</h3>
+      <p>Printable coloring pages — liberty themes for kids and grown-ups. Download instantly, print at home.</p>
+      <div class="price"><span class="token-price">1 token</span> <span>or $1</span></div>
+      <div class="row">
+        <button class="btn small token-btn" data-pay-tokens>Pay with Tokens</button>
+        <a class="btn small buy-btn" href="https://buy.stripe.com/8x2cMY0lY7Um59zgw45wI07" target="_blank" rel="noopener">Buy — $1</a>
+      </div>
+      <p class="token-status"></p>
+    </article>
+    </div>
+
+  </section>
+
+  <section id="catalog" class="tab-panel" role="tabpanel" aria-labelledby="tab-catalog" hidden>
     <h2>The Catalog</h2>
     <p class="sub">Buy it once and it lights up in your library — sealed until it's yours, raised and open the moment it is.</p>
 
@@ -268,7 +388,6 @@
         </div>
       </article>
 
-
       <article class="card" data-product="assistant" data-state="sealed">
         <div class="seal">Sealed</div>
         <div class="thumb">✦</div>
@@ -281,7 +400,6 @@
           <a class="btn small open-btn" href="assistant.html">Open Assistant</a>
         </div>
       </article>
-
 
       <article class="card" data-product="assistant_pro" data-state="sealed">
         <div class="seal">Sealed</div>
@@ -297,7 +415,6 @@
         </div>
       </article>
 
-
       <article class="card" data-product="scam_intel" data-state="sealed">
         <div class="seal">Sealed</div>
         <div class="thumb">&#128737;</div>
@@ -308,7 +425,6 @@
           <a class="btn small open-btn" href="scam-intel.html">Open Dashboard</a>
         </div>
       </article>
-
 
       <article class="card" data-product="equalizer_real_estate" data-state="sealed">
         <div class="seal">Sealed</div>
@@ -324,7 +440,6 @@
         </div>
       </article>
 
-
       <article class="card" data-product="equalizer_dv" data-state="sealed">
         <div class="seal">Sealed</div>
         <div class="thumb">⚜</div>
@@ -339,7 +454,6 @@
         </div>
       </article>
 
-
       <article class="card free"><div class="tag">In the works</div><div class="thumb">📄</div>
         <h3>The Equalizer — Arrested While Innocent</h3><p>The next edition in build: the guide for fighting a case that should never have been filed.</p>
         <a class="btn small ghost" href="#" data-factsheet="equalizer-arrested-innocent">Preview the sheet</a></article>
@@ -349,8 +463,7 @@
     </div>
   </section>
 
-
-  <section id="free">
+  <section id="free" class="tab-panel" role="tabpanel" aria-labelledby="tab-free" hidden>
     <h2>Free Fact Sheets</h2>
     <p class="sub">No account, no charge. Know your rights before you need them — pass them on.</p>
     <div class="grid">
@@ -375,8 +488,7 @@
     </div>
   </section>
 
-
-  <section id="library">
+  <section id="library" class="tab-panel" role="tabpanel" aria-labelledby="tab-library" hidden>
     <h2>Law Library</h2>
     <p class="sub">Free templates, no account, no charge. Download, fill in, and file — these live here on the store now.</p>
     <div class="grid">
@@ -409,8 +521,7 @@
     <p class="sub">General information only — not legal advice. Confirm current rules with the court clerk or a licensed attorney before filing. Need help filling one in? Ask the Legal Assistant — that's what the paid packs are for.</p>
   </section>
 
-
-  <div class="donate">
+  <div class="donate tab-panel" id="donate" role="tabpanel" aria-labelledby="tab-donate" hidden>
     <h2>Fuel the Work</h2>
     <p>The audits, the filings, and the free sheets run on citizen support. Every dollar goes to the work — records fees, printing, and keeping the lights on.</p>
     <a class="btn" href="https://buy.stripe.com/7sYfZa9Wy3E6bxX93C5wI03" target="_blank" rel="noopener">Donate — $1 or more</a>
@@ -456,5 +567,171 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.min.js"></script>
 <script src="members.js"></script>
+<script>
+(function(){
+  "use strict";
+  var SUPABASE_URL = "https://jesrbqrwbacuirwxbkis.supabase.co";
+  var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Implc3JicXJ3YmFjdWlyd3hia2lzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE2NTU2OTcsImV4cCI6MjEwNzIzMTY5N30._LCnNC2JIjijt6n0u3kKestF5G2Zsjju4hEv1d1tImc";
+
+  var SPEND_URL = SUPABASE_URL + "/functions/v1/spend-tokens";
+
+  var DOWNLOADS = {
+    "coloring-sheets": "https://jesrbqrwbacuirwxbkis.supabase.co/storage/v1/object/public/housed-merch/coloring-sheets.pdf",
+    "tattoo-flash": "https://jesrbqrwbacuirwxbkis.supabase.co/storage/v1/object/public/housed-merch/tattoo-flash.pdf",
+    "activity-book": "https://jesrbqrwbacuirwxbkis.supabase.co/storage/v1/object/public/housed-merch/activity-book.pdf",
+    "stickers": "https://jesrbqrwbacuirwxbkis.supabase.co/storage/v1/object/public/housed-merch/citizen-stickers.pdf"
+  };
+
+  if (!window.supabase) return; // CDN unreachable — page works, tokens stay off
+  var client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+  function say(text){
+    var t = document.getElementById("toast");
+    if (t) { t.textContent = text; t.classList.add("show"); setTimeout(function(){ t.classList.remove("show"); }, 4500); }
+  }
+  function uuid(){ return (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : ("tok-" + Date.now() + "-" + Math.floor(Math.random()*1e9)); }
+
+
+  async function refreshBalance(){
+    var chip = document.getElementById("token-chip");
+    if (!chip) return;
+    var s = await client.auth.getSession();
+    var session = s.data.session || null;
+    if (!session || !session.user || !session.user.email) { chip.hidden = true; return; }
+    chip.hidden = false;
+    var el = document.getElementById("token-balance");
+    try {
+      var r = await client.from("member_tokens").select("balance")
+        .eq("email", session.user.email.toLowerCase()).maybeSingle();
+      el.textContent = (r.data && typeof r.data.balance === "number") ? r.data.balance : 0;
+    } catch (e) { el.textContent = "—"; }
+  }
+  client.auth.onAuthStateChange(function(){ refreshBalance(); });
+  refreshBalance();
+
+
+  document.querySelectorAll("[data-pay-tokens]").forEach(function(btn){
+    btn.addEventListener("click", async function(){
+      var card = btn.closest("[data-item-key]");
+      var itemKey = card.getAttribute("data-item-key");
+      var price = parseInt(card.getAttribute("data-token-price") || "0", 10);
+      var physical = card.getAttribute("data-physical") === "true";
+      var status = card.querySelector(".token-status");
+      if (!price || price <= 0) { say("This item has no token price set yet."); return; }
+
+      var s = await client.auth.getSession();
+      var session = s.data.session || null;
+      if (!session) { say("Sign in first — tokens live on your member account."); return; }
+
+
+      var shipping = null;
+      if (physical) {
+        var form = card.querySelector(".ship-form");
+        if (!form) {
+          form = document.createElement("div");
+          form.className = "ship-form";
+          form.innerHTML =
+            '<input name="name" placeholder="Full name" autocomplete="name">' +
+            '<input name="address" placeholder="Street address" autocomplete="street-address">' +
+            '<input name="city" placeholder="City" autocomplete="address-level2">' +
+            '<input name="state" placeholder="State" autocomplete="address-level1">' +
+            '<input name="zip" placeholder="ZIP" autocomplete="postal-code">' +
+            '<button class="btn small token-btn" type="button">Confirm address &amp; pay ' + price + ' tokens</button>';
+          card.appendChild(form);
+          form.querySelector("button").addEventListener("click", function(){ pay(); });
+          say("Add your shipping address, then confirm.");
+          return;
+        }
+        var vals = {};
+        form.querySelectorAll("input").forEach(function(i){ vals[i.name] = i.value.trim(); });
+        if (!vals.name || !vals.address || !vals.city || !vals.state || !vals.zip) {
+          say("Fill in the full shipping address first."); return;
+        }
+        shipping = vals;
+      }
+
+      pay();
+      async function pay(){
+        btn.disabled = true;
+        try {
+          var res = await fetch(SPEND_URL, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer " + session.access_token,
+              "apikey": SUPABASE_ANON_KEY
+            },
+            body: JSON.stringify({
+              item_key: itemKey,
+              idempotency_key: uuid(),
+              shipping: shipping
+            })
+          });
+          var out = await res.json().catch(function(){ return {}; });
+          if (!res.ok) {
+            if (res.status === 402) {
+              say("Not enough tokens — you need " + price + ". Donate $1 per token, then come back.");
+            } else {
+              say(out.error || "Token payment failed — no tokens were taken.");
+            }
+            return;
+          }
+
+          refreshBalance();
+          status.innerHTML = '<span class="token-paid">Paid with ' + out.tokens + ' tokens &#10003;</span>' +
+            (out.replayed ? ' <span class="token-note">(already paid — showing your earlier order)</span>' : '');
+          btn.disabled = true; btn.textContent = "Paid with Tokens";
+          if (!out.physical && DOWNLOADS[itemKey] && DOWNLOADS[itemKey].indexOf("[PDF") !== 0) {
+            status.innerHTML += ' <a class="btn small ghost" href="' + DOWNLOADS[itemKey] + '" download>Download your files</a>';
+          } else if (!out.physical) {
+            status.innerHTML += ' <span class="token-note">Your download link will appear here once the files are ready.</span>';
+          } else {
+            status.innerHTML += ' <span class="token-note">On its way — we ship it and mark your order fulfilled.</span>';
+          }
+          say("Paid with " + out.tokens + " tokens. Balance now " + out.balance + ".");
+        } catch (e) {
+          say("Network error — no tokens were taken. Try again.");
+        } finally {
+          if (btn.textContent !== "Paid with Tokens") btn.disabled = false;
+        }
+      }
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var PANELS = ["merchandise","catalog","free","library","donate"];
+  var tabsBar = document.querySelector(".store-tabs");
+  function activate(id, scroll){
+    PANELS.forEach(function(p){
+      var panel = document.getElementById(p);
+      var btn = document.getElementById("tab-" + p);
+      if (!panel || !btn) return;
+      var on = (p === id);
+      panel.hidden = !on;
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    if (scroll && tabsBar) tabsBar.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+  document.querySelectorAll(".store-tabs [role='tab']").forEach(function(btn){
+    btn.addEventListener("click", function(){ activate(btn.getAttribute("data-tab-target"), true); });
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    var target = a.getAttribute("href").slice(1);
+    if (PANELS.indexOf(target) < 0) return;
+    a.addEventListener("click", function(ev){
+      ev.preventDefault();
+      activate(target, true);
+      try { history.replaceState(null, "", "#" + target); } catch(e){}
+    });
+  });
+
+  var hash = (location.hash || "").slice(1);
+  if (PANELS.indexOf(hash) >= 0) activate(hash, false);
+})();
+</script>
 </body>
 </html>
